@@ -1,0 +1,67 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Interactive Cookie Monster color card with eye-tracking animation" />
+  <title>Cookie Monster Color Card</title>
+
+  <link rel="stylesheet" href="./styles.css" />
+  <script src="./app.js" defer></script>
+</head>
+
+<body>
+  <main class="stage">
+    <article class="card" aria-label="Cookie Monster color card">
+      <div class="frame" aria-hidden="true">
+        <div class="eyes" role="img" aria-label="Cookie Monster eyes that follow your cursor">
+          <div class="eye" data-eye>
+            <div class="pupil" data-pupil></div>
+            <div class="highlight"></div>
+          </div>
+          <div class="eye" data-eye>
+            <div class="pupil" data-pupil></div>
+            <div class="highlight"></div>
+          </div>
+        </div>
+      </div>
+
+      <section class="info">
+        <h1 class="hex" data-color="#0062AD">#0062AD</h1>
+        <p class="name">Reddy</p>
+        <p class="meta">Sesame Street</p>
+        
+        <div class="controls">
+          <button class="btn-copy" data-copy-btn aria-label="Copy color code">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+              <rect x="9" y="9" width="13" height="13" rx="2" ry="2"></rect>
+              <path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"></path>
+            </svg>
+            <span>Copy Color</span>
+          </button>
+          
+          <button class="btn-blink" data-blink-btn aria-label="Make Cookie Monster blink">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+              <path d="M1 12s4-8 11-8 11 8 11 8-4 8-11 8-11-8-11-8z"></path>
+              <circle cx="12" cy="12" r="3"></circle>
+            </svg>
+            <span>Blink</span>
+          </button>
+        </div>
+      </section>
+    </article>
+
+    <footer class="footer">
+      <a class="link" href="https://anotherplanet.io/" target="_blank" rel="noreferrer">
+        https://anotherplanet.io/
+      </a>
+      <p class="thanks">Thank you to Rafael Serra for the original design</p>
+    </footer>
+  </main>
+
+  <!-- Toast notification -->
+  <div class="toast" data-toast aria-live="polite" aria-atomic="true" hidden>
+    <span data-toast-message></span>
+  </div>
+</body>
+</html>
